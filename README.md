@@ -12,4 +12,4 @@ Web3 builder and onchain explorer. I build small interactive tools, simulators a
 HTML · JavaScript · Python · Solidity basics
 
 ### Find me
-- X: [@blackcap_eth](https://x.com/blackcap_eth)
+- X: [@blackcapweb](https://x.com/blackcapweb)
